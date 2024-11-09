@@ -167,6 +167,16 @@ a:hover{
     transform: scale(1.1);
 }
 
+.sign-up-link{
+    display: block;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: gray;
+    text-decoration: none;
+}
+
+/*Sign-In*/
+
 /*home body*/
 .feature{
     background: linear-gradient(to left,skyblue,black 90%);
@@ -197,5 +207,9 @@ a:hover{
 
 /*about-us.html*/
 .about-info{
+    margin-top: 100px;
     margin-left: 20px;
+    background-color: skyblue;
+    color: white;
+    width: 95vw;
 }
