@@ -213,3 +213,17 @@ a:hover{
     color: white;
     width: 95vw;
 }
+
+.about-us{
+    font-display: italic;
+    text-align: justify;
+    border: 0 solid green;
+    
+}
+.ele{
+    display: inline-block;
+
+}
+.Ron{
+    display: inline-block;
+}
