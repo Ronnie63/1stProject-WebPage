@@ -169,7 +169,7 @@ a:hover{
     outline-color: rgb(224, 168, 46);
 }
 
-.log-btn{
+#log-btn{
     color: white;
     background-color: skyblue;
     border: none;
@@ -182,13 +182,104 @@ a:hover{
     transition: 0.3s;
 }
 
-.log-btn:active{
+
+#log-btn:active{
     color: skyblue;
     background-color: white;
     border: 3px solid skyblue;
 }
 
-.log-btn:hover{
+#log-btn:hover{
+    transform: scale(1.1);
+}
+
+#Sign-up-h1{
+    color: skyblue;
+    margin-top: 20px;
+    margin-bottom: 5px;
+    font-size: 30px;
+}
+
+.Sign-up-form{
+    width: fit-content;
+    border-radius: 10px;
+    text-align: center;
+    margin: 120px auto;
+    background-color: white;
+    padding: 2px 10px;
+    box-shadow: -2px 2px 5px gray;
+}
+
+#Sign-up-username{
+    display: block;
+    position: relative;
+    margin: 20px;
+    padding: 10px;
+    padding-left: 25px;
+    width: 360px;
+    height: 70px;
+    border-radius: 10px;
+    border: 2px solid gray;
+    transition: 0.3s;
+}
+
+#Sign-up-username:hover{
+    border: 2px solid rgb(224, 168, 46);
+    transform: scale(1.1);
+    outline-color: rgb(224, 168, 46);
+}
+
+#Sign-up-username:focus{
+    border: 2px solid rgb(224, 168, 46);
+    transform: scale(1.1);
+    outline-color: rgb(224, 168, 46);
+}
+
+#Sign-up-password{
+    display: block;
+    position: relative;
+    margin: 20px;
+    padding: 10px;
+    padding-left: 25px;
+    width: 360px;
+    height: 70px;
+    border-radius: 10px;
+    border: 2px solid gray;
+    transition: 0.3s;
+}
+
+#Sign-up-password:hover{
+    border: 2px solid rgb(224, 168, 46);
+    transform: scale(1.1);
+    outline-color: rgb(224, 168, 46);
+}
+
+#Sign-up-password:focus{
+    border: 2px solid rgb(224, 168, 46);
+    transform: scale(1.1);
+    outline-color: rgb(224, 168, 46);
+}
+
+#Sign-up-btn{
+    color: white;
+    background-color: skyblue;
+    border: none;
+    border-radius: 20px;
+    width: 360px;
+    height: 50px;
+    font-size: 24px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#Sign-up-btn:active{
+    color: skyblue;
+    background-color: white;
+    border: 3px solid skyblue;
+}
+
+#Sign-up-btn:hover{
     transform: scale(1.1);
 }
 
@@ -203,8 +294,6 @@ a:hover{
 .sign-up-link:hover{
     color: blue;
 }
-
-/*Sign-In*/
 
 /*home body*/
 .feature{
@@ -230,16 +319,18 @@ a:hover{
 }
 
 .grid{
+    margin: 40px;
     display: flex;
-    gap: 20px;
+    gap: 60px;
     flex-wrap: wrap;
     justify-content: center;
 }
 
 .items{
-    width: 200px;
-    height: 200px;
-    background-color: black;
+    width: 300px;
+    height: 400px;
+    background-color: white;
+    box-shadow: 3px 3px 10px;
     border-radius: 30px;
 }
 
@@ -265,7 +356,6 @@ a:hover{
 .Creators{
     display: flex;
     justify-content: center;
-    flex-direction: column;
     gap: 60px;
     margin: 40px;
 }
