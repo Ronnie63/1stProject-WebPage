@@ -389,3 +389,7 @@ a:hover{
     height: 100px;
     box-shadow: 3px -3px 10px;
 }
+.photo{
+    margin-top: 80px;
+    border-radius: 10px;
+}
