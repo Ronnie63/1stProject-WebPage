@@ -1,4 +1,3 @@
-
 let username = JSON.parse(localStorage.getItem("username")) || [];
 let password = JSON.parse(localStorage.getItem("password")) || [];
 
