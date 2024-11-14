@@ -51,10 +51,29 @@ a:hover{
 .Features{
     background: linear-gradient(to left,transparent 40% , black);
     width: 100%;
-    height: 640px;  
+    height: 640px;
 }
 
 .picholder{
-    
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
+.slides{
+    display: flex;
+    flex-direction: column;
+}
+
+.slidenav{
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.pics{
+    width: 410px;
+    height: 300px;
+    overflow: hidden;
+    display: flex;
+}
