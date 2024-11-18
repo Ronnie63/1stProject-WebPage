@@ -126,8 +126,9 @@ a:hover{
 }
 .grids{
     display: flex;
-    gap: 40px;
+    gap: 50px;
     flex-wrap: wrap;
+    justify-content: center;
     margin: 40px;
 }
 .items{
@@ -136,4 +137,16 @@ a:hover{
     background-color: white;
     box-shadow: -3px 3px 10px;
     border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+}
+.itemImg2{
+    margin-top: -0px;
+    width: 290px;
+}
+.price{
+    margin-bottom: -70px;
+    margin-left: 20px;
+    color: #ff9900;
+    font-size: 24px;
 }
