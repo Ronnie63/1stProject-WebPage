@@ -144,18 +144,6 @@ a:hover{
     outline-color: rgb(224, 168, 46);
 }
 
-#log-input-password{
-    display: block;
-    position: relative;
-    margin: 20px;
-    padding: 10px;
-    padding-left: 25px;
-    width: 360px;
-    height: 50px;
-    border-radius: 10px;
-    border: 2px solid gray;
-    transition: 0.3s;
-}
 
 #log-input-password:hover{
     border: 2px solid rgb(224, 168, 46);
