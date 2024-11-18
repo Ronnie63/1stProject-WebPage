@@ -150,3 +150,25 @@ a:hover{
     color: #ff9900;
     font-size: 24px;
 }
+.itemName{
+    margin-top: -40px;
+    margin-left: 20px;
+    cursor: pointer;
+}
+.itemName:hover{
+    text-decoration: underline;
+    color: blue;
+}
+.buy{
+    color: white;
+    background-color: skyblue;
+    border-radius: 30px;
+    margin-top: -10px;
+    width: 80px;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+.buy:hover,
+.buy:active{
+    border: 3px solid skyblue;
+}
