@@ -1,53 +1,44 @@
 *{
     font-family: Arial Black;
 }
-
 html{
     scroll-behavior: smooth;
 }
-
 body{
     margin: 0;
     padding: 0;
-    background-color: gray;
+    background-color: lightgray;
 }
-
 header{
     background-color: skyblue;
     width: 100%;
     position: fixed;
     top: 0;
 }
-
 a{
     color: white;
     padding: 10px;
     text-decoration: none;
     transition: 0.5s;
 }
-
 a:hover{
     background-color: white;
     color: skyblue;
     border-radius: 40px;
 }
-
 .brand{
     display: inline-block;
     margin-left: 50px;
 }
-
 #brand{
     letter-spacing: 10px;
     color: white;
 }
-
 .nav{
     float: right;
     margin-top: 32px;
     margin-right: 40px;
 }
-
 .Features{
     background: linear-gradient(to left,cyan, black 50%);
     width: 100%;
@@ -55,23 +46,19 @@ a:hover{
     display: flex;
     gap: 130px;
 }
-
 .text{
     display: flex;
     align-items: center;
 }
-
 #greeting1{
     color: white;
     font-size: 50px;
     margin-left: 90px;
     margin-bottom: -40px;
 }
-
 #lowText{
     font-size: 20px;
 }
-
 #greeting2{
     color: white;
     font-size: 35px;
@@ -81,59 +68,72 @@ a:hover{
     color: skyblue;
     font-size: 55px;
 }
-
 #greeting3{
     color: white;
     font-size: 20px;
     margin-left: 90px;
 }
-
 .picholder{
     display: flex;
     align-items: center;
 }
-
 .slides{
     overflow: hidden;
 }
-
 .pics{
     display: flex;
     width: 400px;
-    gap: 10px;
-    animation: slide 10s infinite;
+    gap: 70px;
+    animation: slide 40s infinite;
 }
-
-.pic1{
-    width: 400px;
-    height: 300px;
-}
-.pic2{
+.pic{
+    cursor: pointer;
     width: 400px;
     height: 300px;
 }
 
 @keyframes slide{
     0%{
-        transform: translateX(0);
+        transform: translateX(0%);
     }
-    25%{
-        transform: translateX(-100%);
+    10%{
+        transform: translateX(-90%);
+    }
+    20%{
+        transform: translateX(-180%);
+    }
+    30%{
+        transform: translateX(-270%);
+    }
+    40%{
+        transform: translateX(-360%);
     }
     50%{
-        transform: translateX(-100%);
+        transform: translateX(-450%);
     }
 }
-
 .textBox{
-    background-color: white;
+    background: linear-gradient(to left, transparent 5%,white);
     border-left: 15px solid skyblue;
     padding: 20px;
     margin: 20px;
     margin-left: 50px;
+    box-shadow: -9px 7px 20px;
 }
-
 #collection{
     color: skyblue;
-
+    font-size: 40px;
+}
+.grids{
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin: 40px;
+}
+.items{
+    width: 280px;
+    height: 325px;
+    background-color: white;
+    box-shadow: -3px 3px 10px;
+    border-radius: 30px;
 }
