@@ -2,12 +2,17 @@
     font-family: Arial Black;
 }
 html{
+    scroll-padding-top: 5rem;
     scroll-behavior: smooth;
 }
 body{
     margin: 0;
     padding: 0;
     background-color: lightgray;
+}
+.emptySpace{
+    width: 100%;
+    height: 88px;
 }
 header{
     background-color: skyblue;
@@ -42,9 +47,9 @@ a:hover{
 .Features{
     background: linear-gradient(to left,cyan, black 50%);
     width: 100%;
-    height: 640px;
+    height: 80vh;
     display: flex;
-    gap: 130px;
+    gap: 200px;
 }
 .text{
     display: flex;
@@ -87,11 +92,9 @@ a:hover{
     animation: slide 40s infinite;
 }
 .pic{
-    cursor: pointer;
     width: 400px;
     height: 300px;
 }
-
 @keyframes slide{
     0%{
         transform: translateX(0%);
