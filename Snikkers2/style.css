@@ -192,14 +192,13 @@ a:hover{
     font-size: 40px;
 }
 .pic2holder{
-    box-shadow: -5px 0px 20px inset;
     border-radius: 30px;
     width: 50%;
     cursor: pointer;
+    background: linear-gradient(to bottom, gray, white);
     transition: 0.3s;
 }
 #Picture1{
-
 }
 .pic2description{
     display: flex;
