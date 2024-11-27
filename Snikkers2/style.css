@@ -1,14 +1,12 @@
-*{
-    font-family: Arial Black;
-}
+
 html{
     scroll-padding-top: 5rem;
     scroll-behavior: smooth;
 }
 body{
     margin: 0;
-    padding: 0;
     background-color: lightgray;
+    font-family: Arial Black;
 }
 .emptySpace{
     width: 100%;
@@ -46,10 +44,11 @@ a:hover{
 }
 .Features{
     background: linear-gradient(to left,cyan, black 50%);
-    width: 100%;
-    height: 80vh;
+   
+    height: 560px;
     display: flex;
-    gap: 200px;
+    gap: 20%;
+    padding: 30px;
 }
 .text{
     display: flex;
@@ -119,20 +118,18 @@ a:hover{
     background: linear-gradient(to left, transparent 5%,white);
     border-left: 15px solid skyblue;
     padding: 20px;
-    margin: 20px;
-    margin-left: 50px;
-    box-shadow: -9px 7px 20px;
+    margin: 30px;
+    box-shadow: -9px 7px 20px lightgray;
 }
 #collection{
     color: skyblue;
     font-size: 40px;
 }
 .grids{
+    margin: 20px;
     display: flex;
     gap: 50px;
     flex-wrap: wrap;
-    justify-content: center;
-    margin: 40px;
 }
 .items{
     width: 280px;
@@ -144,7 +141,6 @@ a:hover{
     flex-direction: column;
 }
 .itemImg2{
-    margin-top: -0px;
     width: 290px;
 }
 .price{
@@ -365,12 +361,12 @@ a:hover{
 .buy5:active{
     border: 3px solid skyblue;
 }
-footer{
+.footer{
     background-color: gray;
-    width: 100%;
-    height: 100px;
+    font-family: Arial;
     color: white;
     display: flex;
+<<<<<<< HEAD
     padding: 20px;
 }
 /*pic10*/
@@ -422,4 +418,7 @@ footer{
 .picsize{
     width:500px;
     
+=======
+    justify-content: space-around;
+>>>>>>> 4911b3168fc202e88a1fa7d12cd3a70a76aa5ae8
 }
