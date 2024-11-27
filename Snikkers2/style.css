@@ -373,3 +373,53 @@ footer{
     display: flex;
     padding: 20px;
 }
+/*pic10*/
+
+.pic10container{
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    box-shadow: 3px 3px 10px black;
+    margin: 100px 0px;
+    border-radius: 30px;
+    display: flex;
+    gap: 5%;
+}
+.pic10Text{
+    color: skyblue;
+    font-size: 40px;
+}
+.pic10holder{
+    box-shadow: -5px 0px 20px inset;
+    border-radius: 30px;
+    width: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#Picture10{
+}
+.pic10description{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 50%;
+}
+.buy10{
+    width: 360px;
+    background-color: skyblue;
+    border-radius: 30px;
+    font-size: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+.buy10:hover,
+.buy10:active{
+    border: 3px solid skyblue;
+}
+.picsize{
+    width:500px;
+    
+}
