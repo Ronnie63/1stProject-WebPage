@@ -18,13 +18,13 @@ header{
     position: fixed;
     top: 0;
 }
-a{
+.navs{
     color: white;
     padding: 10px;
     text-decoration: none;
     transition: 0.5s;
 }
-a:hover{
+.navs:hover{
     background-color: white;
     color: skyblue;
     border-radius: 40px;
@@ -44,8 +44,7 @@ a:hover{
 }
 .Features{
     background: linear-gradient(to left,cyan, black 50%);
-   
-    height: 560px;
+    height: 510px;
     display: flex;
     gap: 20%;
     padding: 30px;
@@ -126,7 +125,7 @@ a:hover{
     font-size: 40px;
 }
 .grids{
-    margin: 20px;
+    margin: 30px;
     display: flex;
     gap: 50px;
     flex-wrap: wrap;
@@ -149,29 +148,24 @@ a:hover{
     color: #ff9900;
     font-size: 24px;
 }
-.itemName{
-    margin-top: -40px;
-    margin-left: 20px;
+img{
     cursor: pointer;
+}
+.itemName{
+    cursor: pointer;
+    margin-left: 20px;
+    margin-top: -30px;
+    transition: 0.3s;
 }
 .itemName:hover{
     text-decoration: underline;
     color: blue;
 }
 .buy{
-    color: white;
-    background-color: skyblue;
-    border-radius: 30px;
-    margin-top: -10px;
-    width: 80px;
-    margin-left: 20px;
-    transition: 0.3s;
+    color: black;
+    text-decoration: none;
 }
-.buy:hover,
-.buy:active{
-    border: 3px solid skyblue;
 
-}
 /* piicture1*/
 .pic2container{
     width: 100%;
@@ -193,8 +187,6 @@ a:hover{
     cursor: pointer;
     background: linear-gradient(to bottom, gray, white);
     transition: 0.3s;
-}
-#Picture1{
 }
 .pic2description{
     display: flex;
@@ -362,12 +354,25 @@ a:hover{
     border: 3px solid skyblue;
 }
 .footer{
-    background-color: gray;
     font-family: Arial;
-    color: white;
     display: flex;
-<<<<<<< HEAD
     padding: 20px;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0px -3px 10px gray;
+}
+.footerText1{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.contacts{
+    color: black;
+    text-decoration: none;
+}
+.contacts:hover{
+    text-decoration: underline;
+    color: blue;
 }
 /*pic10*/
 
@@ -417,8 +422,5 @@ a:hover{
 }
 .picsize{
     width:500px;
-    
-=======
     justify-content: space-around;
->>>>>>> 4911b3168fc202e88a1fa7d12cd3a70a76aa5ae8
 }
