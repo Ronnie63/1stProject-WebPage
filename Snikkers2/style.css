@@ -602,6 +602,56 @@ header{
     width: 50%;
 }
 .buy7{
+    color: white;
+    width: 300px;
+    background-color: skyblue;
+    padding: 10px;
+    border: none;
+    border-radius: 30px;
+    font-size: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.buy7:hover,
+.buy7:active{
+    border: 5px solid skyblue;
+    background-color: white;
+    color: skyblue;
+}
+/*p6*/
+
+.pic6container{
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    box-shadow: 3px 3px 10px black;
+    margin: 100px 0px;
+    border-radius: 30px;
+    display: flex;
+    gap: 5%;
+}
+.pic6Text{
+    color: black;
+    font-size: 40px;
+}
+.pic6holder{
+    box-shadow: -5px 0px 20px inset;
+    border-radius: 30px;
+    width: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.pic6description{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 50%;
+}
+.buy6{
     width: 360px;
     background-color: skyblue;
     border-radius: 30px;
@@ -611,7 +661,9 @@ header{
     justify-content: center;
     transition: 0.3s;
 }
-.buy7:hover,
-.buy7:active{
-    border: 3px solid skyblue;
+.buy6:hover,
+.buy6:active{
+    border: 5px solid skyblue;
+    background-color: white;
+    color: skyblue;
 }
