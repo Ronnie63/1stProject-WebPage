@@ -24,17 +24,28 @@
             <p class="pic2Text">Jordan Heir Series PF 'White/Black Volt'</p>
             <button onclick="buyForm()" class="buy2">Buy here</button>
         </div>
+        
+    </div>
+
+    <div class="blackBackground" id="form">
         <!--Buy Form-->
-        <div class="formContainer" id="form">
-            <div class="buyForm">
-                <span class="close">
-                    <button class="closeB" onclick="closeForm()">Close</button>
-                </span>
-                <div class="requirements">
-                    <span>Name: <input type="text" class="req" placeholder="Enter Your Name"></span>
-                    <span>Address: <input type="text"  class="req" placeholder="Enter Your Address on where you want it to ship">
-                    <span>Contacts: <input type="text" class="req" placeholder="Enter Your Contact number for means to contact"></span>
+        <div class="buyForm">
+            <!--Heading-->
+            <div class="headingBuyForm">
+                <h2 class="heading">Fill up this form to Purchase this Product</h2>
+                <button class="closeB" onclick="closeForm()">Close</button>
+            </div>
+            <div class="requirements">
+                <!--First Name & Last Name Test-->
+                <div class="NameReq">
+                    <form>
+                        <label for="fname">First Name <span id="dot1">*</span>
+                            <input type="text" placeholder="First Name" id="fname" required>
+                        </label>
+                        <label for="lname">Last Name <span id="dot2">*</span>
+                        <input type="text" placeholder="Last Name" id="lname" required> </label>
                 </div>
+                </form>
             </div>
         </div>
     </div>

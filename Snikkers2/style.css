@@ -185,10 +185,12 @@ img{
     display: flex;
     gap: 5%;
 }
+
 .pic2Text{
     color: rgb(24, 24, 24);
     font-size: 40px;
 }
+
 .pic2holder{
     border-radius: 30px;
     width: 50%;
@@ -196,6 +198,7 @@ img{
     background: linear-gradient(to bottom, gray, white);
     transition: 0.3s;
 }
+
 .pic2description{
     display: flex;
     justify-content: center;
@@ -203,6 +206,7 @@ img{
     flex-direction: column;
     width: 50%;
 }
+
 .buy2{
     color: white;
     width: 300px;
@@ -217,53 +221,75 @@ img{
     cursor: pointer;
     transition: 0.3s;
 }
+
 .buy2:hover,
 .buy2:active{
     border: 5px solid skyblue;
     background-color: white;
     color: skyblue;
 }
-.formContainer{
+
+.blackBackground{
     position: absolute;
-    top: 25%;
-    right: 25%;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.253);
     visibility: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
+
 .buyForm{
     width: 700px;
     background-color: white;
     border: 3px solid skyblue;
-    border-radius: 30px;
 }
-.close{
-    float: right;
-    margin: 20px;
+
+.headingBuyForm{
+    background-color: skyblue;
+    height: 60px;
+    display: flex;
+    justify-content: space-around;
+
 }
+
+.heading{
+    color: white;
+}
+
 .closeB{
     background: none;
     border: none;
-    color: skyblue;
+    color: white;
     font-size: 20px;
+    cursor: pointer;
     transition: 0.2s;
 }
+
 .closeB:hover{
     transform: scale(1.1);
 }
-.requirements{
-    padding: 40px;
+
+.NameReq{
+    margin: 20px;
     display: flex;
-    flex-direction: column;
-    align-items: center;
+    gap: 20px;
 }
-.req{
-    border-radius: 30px;
-    border: 2px solid skyblue;
-    width: 500px;
+
+#fname{
+    width: 130px;
+    height: 20px;
     padding: 10px;
 }
-.req:focus{
-    outline: none;
+
+#lname{
+    width: 130px;
+    height: 20px;
+    padding: 10px;
 }
+
 /*pic 3*/
 .pic3container{
     width: 100%;
@@ -496,18 +522,23 @@ img{
 .Elemar{
     display: flex;
     justify-content: center;
-    gap: 100px;
+    align-items: center;
+    gap: 20px;
     background-color: white;
     padding: 30px;
     border-radius: 30px;
-    
 }
 
+.pic{
+    width: 300px;
+    border-radius: 100%;
+}
 
 .Ronnie{
     display: flex;
     justify-content: center;
-    gap: 100px;
+    align-items: center;
+    gap: 20px;
     background-color: white;
     padding: 30px;
     border-radius: 30px;
@@ -516,18 +547,4 @@ img{
 .footer{
     height: 100px;
     box-shadow: 3px -3px 10px;
-}
-.photo{
-    margin-top: 20px;
-    border-radius: 10px;
-}
-.one{
-    margin: 10px;
-    width: 60%;
-
-}
-.one{
-    font-size: 14px;    
-    float: center;
-        width: 300px;
 }
