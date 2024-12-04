@@ -543,7 +543,6 @@ img{
     font-size: 14px;    
     float: center;
         width: 300px;
-<<<<<<< HEAD
 }
 header{
     background-color: skyblue;
@@ -596,6 +595,4 @@ header{
 .buy7:hover,
 .buy7:active{
     border: 3px solid skyblue;
-=======
->>>>>>> ae20a228ed96b12f35d867c064e4f70b2202f959
 }
