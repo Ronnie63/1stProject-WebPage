@@ -278,13 +278,24 @@ img{
     gap: 20px;
 }
 
-#fname{
+.firstname{
+    width: 130px;
+    height: 20px;
+    padding: 10px;
+}
+
+.lastName{
     width: 130px;
     height: 20px;
     padding: 10px;
 }
 
 #lname{
+    width: 130px;
+    height: 20px;
+    padding: 10px;
+}
+#fname{
     width: 130px;
     height: 20px;
     padding: 10px;
@@ -434,6 +445,7 @@ img{
     display: flex;
     padding: 20px;
     display: flex;
+    padding-bottom: 20px;
     justify-content: center;
     box-shadow: 0px -3px 10px gray;
 }
@@ -454,26 +466,24 @@ img{
 /*pic10*/
 
 .pic10container{
-    width: 100%;
-    height: 100%;
     background-color: white;
     box-shadow: 3px 3px 10px black;
-    margin: 100px 0px;
+    margin: 120px 30px;
     border-radius: 30px;
     display: flex;
     gap: 5%;
 }
 .pic10Text{
-    color: skyblue;
-    font-size: 40px;
+    font-size: 60px;
 }
+
 .pic10holder{
-    box-shadow: -5px 0px 20px inset;
     border-radius: 30px;
-    width: 50%;
+    height: 500px;
     cursor: pointer;
-    transition: 0.3s;
+    background: linear-gradient(to bottom, gray, white);
 }
+
 .pic10description{
     display: flex;
     justify-content: center;
@@ -481,23 +491,30 @@ img{
     flex-direction: column;
     width: 50%;
 }
+
 .buy10{
-    width: 360px;
+    color: white;
+    width: 300px;
     background-color: skyblue;
+    padding: 10px;
+    border: none;
     border-radius: 30px;
     font-size: 32px;
     display: flex;
     align-items: center;
     justify-content: center;
+    cursor: pointer;
     transition: 0.3s;
 }
+
 .buy10:hover,
 .buy10:active{
-    border: 3px solid skyblue;
+    border: 5px solid skyblue;
+    background-color: white;
+    color: skyblue;
 }
 .picsize{
-    width:500px;
-    justify-content: space-around;
+    width:600px;
 }
 .about-info{
     margin: 30px;
