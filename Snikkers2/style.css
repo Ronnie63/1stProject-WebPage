@@ -148,14 +148,14 @@ header{
 .price{
     margin-bottom: -70px;
     margin-left: 20px;
-    color: #ff9900;
+    color:#b46719;
     font-size: 24px;
 }
 .price1{
     margin-top: -5px;
     margin-bottom: -60px;
     margin-left: 20px;
-    color: #ff9900;
+    color: #b46719;
     font-size: 24px;
 }
 img{
@@ -601,3 +601,9 @@ header{
     background-color: white;
     color: skyblue;
 }
+
+.des{
+    text-align: justify;
+    padding: 50px;
+}
+
